@@ -1,0 +1,38 @@
+{
+  "A1": {
+    "topics": ["Приветствия", "Семья", "Еда", "Числа", "Цвета"],
+    "vocabulary": {
+      "Приветствия": [
+        {"word": "Hello", "translation": "Привет", "example": "Hello, how are you?"},
+        {"word": "Goodbye", "translation": "До свидания", "example": "Goodbye, see you tomorrow!"},
+        {"word": "Please", "translation": "Пожалуйста", "example": "Please, help me."},
+        {"word": "Thank you", "translation": "Спасибо", "example": "Thank you very much!"},
+        {"word": "Sorry", "translation": "Извините", "example": "Sorry, I'm late."}
+      ]
+    }
+  },
+  "A2": {
+    "topics": ["Путешествия", "Покупки", "Хобби", "Погода", "Работа"],
+    "vocabulary": {
+      "Путешествия": [
+        {"word": "Airport", "translation": "Аэропорт", "example": "I'm going to the airport."},
+        {"word": "Ticket", "translation": "Билет", "example": "I need a ticket to London."},
+        {"word": "Hotel", "translation": "Отель", "example": "The hotel is very comfortable."},
+        {"word": "Luggage", "translation": "Багаж", "example": "Where is my luggage?"},
+        {"word": "Passport", "translation": "Паспорт", "example": "Show your passport, please."}
+      ]
+    }
+  },
+  "B1": {
+    "topics": ["Бизнес", "Технологии", "Здоровье", "Образование", "Культура"],
+    "vocabulary": {
+      "Бизнес": [
+        {"word": "Meeting", "translation": "Встреча", "example": "We have a meeting at 3 PM."},
+        {"word": "Deadline", "translation": "Крайний срок", "example": "The deadline is next Friday."},
+        {"word": "Project", "translation": "Проект", "example": "I'm working on a new project."},
+        {"word": "Client", "translation": "Клиент", "example": "The client is satisfied."},
+        {"word": "Revenue", "translation": "Доход", "example": "Our revenue increased by 20%."}
+      ]
+    }
+  }
+}
